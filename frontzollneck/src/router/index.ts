@@ -16,6 +16,7 @@ import PortfolioPage from '@/components/HomePages/PortfolioPage.vue';
 import Poker from '@/components/Poker/PokerPage.vue';
 import passwordGeneratorPage from '../components/PasswordGenerator/passwordGenerator.vue';
 import SharedLinkPage from '@/components/Files/SharedLinkPage.vue';
+import Bucketlist from '@/components/Bucketlist/BucketlistPage.vue';
 
 
 const router = createRouter({
@@ -109,6 +110,12 @@ const router = createRouter({
       name: 'poker',
       component: Poker,
       meta: { requiresAuth: false }
+    },
+    {
+      path: '/apps/bucketlist',
+      name: 'bucketlist',
+      component: Bucketlist,
+      meta: { requiresAuth: true, roles: ['bucketlist'] }
     },
   ]
 })

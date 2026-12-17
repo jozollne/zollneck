@@ -45,6 +45,9 @@ export const useRouterStore = defineStore('functions', {
         goToPoker() {
             router.push({ name: 'poker' });
         },
+        goToBucketlist() {
+            router.push({ name: 'bucketlist' });
+        },
         goToPasswordGenerator() {
             router.push({ name: 'passwordGenerator' });
         }

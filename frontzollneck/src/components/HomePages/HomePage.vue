@@ -4,7 +4,7 @@
       <div class="flex align-items-center justify-content-center">
         <div class="md:pr-8">
           <p class="font-bold text-center md:text-left text-4xl md:text-7xl">
-            Hi, ich bin John Zollner
+            Hi, ich bin John
           </p>
           <p class="text-xl md:text-4xl md:text-left text-center">
             Ich weiß definitiv
@@ -17,7 +17,7 @@
             Wenn du dich anmeldest, kannst du alle Funktionen meiner Website nutzen 🤠🤠🤠
           </p>
         </div>
-        <Image src="/baum_round.png" width="500" preview class="hidden xl:block"></Image>
+        <Image src="/Auto.png" width="500" preview class="hidden xl:block"></Image>
       </div>
       <div class="flex flex-wrap justify-content-center gap-5 align-items-center pt-3">
         <div class="icon-container flex flex-column sm:flex-row align-items-center">

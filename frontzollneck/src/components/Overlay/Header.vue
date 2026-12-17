@@ -255,6 +255,16 @@ const konvertorItems = computed(() => {
     });
   }
 
+  if (authStore.isAuthenticated && authStore.userRoles.includes("bucketlist")) {
+    items.push({
+      label: "Bucketlist",
+      icon: "pi pi-list",
+      command: () => {
+        routerStore.goToBucketlist();
+      },
+    });
+  }
+
   if (authStore.isAuthenticated) {
     items.push({
       label: "Poker",
